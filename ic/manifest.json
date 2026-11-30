@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-11-28T17:43:21+07:00",
+ "updated": "2026-11-30T12:27:24+07:00",
  "packages": [
   {
    "name": "BLSK_v1.7.102_Feliz2021.bfw",
@@ -343,6 +343,34 @@
    "sha256": "132747136053db902affd561cac6c36dc9fdb509c0d212b304677c0c4f0441a4"
   },
   {
+   "name": "BLSK_Zin_EvoGrand.bfw",
+   "family": "BLSK",
+   "ext": ".bfw",
+   "ver": 0,
+   "version": "Zin",
+   "variant": "Zin_EvoGrand",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "633AF2A15CFBC8FC",
+   "stock": true,
+   "size": 25496,
+   "sha256": "99d23c82b83da5cbad6c20223b964081e7148217c803ffe340a29c17177a3b7e"
+  },
+  {
+   "name": "BLSK_Zin_Feliz2025.bfw",
+   "family": "BLSK",
+   "ext": ".bfw",
+   "ver": 0,
+   "version": "Zin",
+   "variant": "Zin_Feliz2025",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "94C8DBFE3217E5A3",
+   "stock": true,
+   "size": 26032,
+   "sha256": "02ff0aaa9027c02da97760170f0d28cb088e4858651e28ebde9e154d71e3a6eb"
+  },
+  {
    "name": "BSTM_v1.8.85_EvoGrand.bfw",
    "family": "BSTM",
    "ext": ".bfw",
@@ -619,6 +647,48 @@
    "image": "4DE92A1AA47D34D3",
    "size": 101256,
    "sha256": "8804f539f765352a176c12f8c0132328433b0e4671a9eb9fdf19f51527f415d2"
+  },
+  {
+   "name": "BSTM_Zin_Feliz2021.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 0,
+   "version": "Zin",
+   "variant": "Zin_Feliz2021",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "20174E6BCEC2F514",
+   "stock": true,
+   "size": 24617,
+   "sha256": "352cd4ac9e95cd7875d836dd290dbf092bd017a4c313605644682f00f3029457"
+  },
+  {
+   "name": "BSTM_Zin_FelizS.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 0,
+   "version": "Zin",
+   "variant": "Zin_FelizS",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "34359633BFCD5DBB",
+   "stock": true,
+   "size": 24076,
+   "sha256": "e171cce17a33a044303093baf4d7cd2f834a031b4d8f3e15ae916b0a08090a4a"
+  },
+  {
+   "name": "BSTM_Zin_KlaraS_3.5.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 0,
+   "version": "Zin",
+   "variant": "Zin_KlaraS_3.5",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "B501C79A411C36AA",
+   "stock": true,
+   "size": 24080,
+   "sha256": "12d54082afdf14cba612966db4a34dab1c288b674b6bccaa1ef61e3b86696d1e"
   }
  ]
 }
