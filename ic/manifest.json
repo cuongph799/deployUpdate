@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-01T12:09:14+07:00",
+ "updated": "2026-12-02T09:57:11+07:00",
  "packages": [
   {
    "name": "BLSK_v1.7.107_Feliz2021.bfw",
@@ -11,9 +11,9 @@
    "variant": "Feliz2021",
    "cfg": "6D5A039F",
    "keyId": "638BA293",
-   "image": "C0DF724E0F421BB7",
+   "image": "CF716DEC93D55840",
    "size": 112281,
-   "sha256": "8c24ce8d30bf1536361a47a029ece4f04bed079b0b711ed02551aa3bdea6e06c"
+   "sha256": "50fb901c1c8f8360a122bd6d5d29cc017dd050cc62759c20c96105cdd0b5b129"
   },
   {
    "name": "BLSK_v1.7.107_Feliz2021.tsp",
@@ -35,9 +35,9 @@
    "variant": "Feliz2025_2.4",
    "cfg": "6E7E31E9",
    "keyId": "638BA293",
-   "image": "043779724FCE91FD",
-   "size": 112385,
-   "sha256": "e4b12d75e6646b7ec8c4f605510a04a5456769506bdc6c6b1a122776b78934d4"
+   "image": "0247C276F0B39DE1",
+   "size": 112394,
+   "sha256": "68e8a3fceb4d79fd89ba148f3dfce5b77f1eab23b790ce9a1cb45871b04a8ab2"
   },
   {
    "name": "BLSK_v1.7.107_Feliz2025_2.4.tsp",
@@ -51,6 +51,19 @@
    "sha256": "8489f16bd345f50b7de1da18d5e8b0e7878ad0d13d17d63857c01d9e1b198407"
   },
   {
+   "name": "BLSK_v1.7.107_FelizNeo.bfw",
+   "family": "BLSK",
+   "ext": ".bfw",
+   "ver": 67435,
+   "version": "1.7.107",
+   "variant": "FelizNeo",
+   "cfg": "6E7E31E9",
+   "keyId": "638BA293",
+   "image": "76D8D9B548B44DFA",
+   "size": 112378,
+   "sha256": "e6fd3eef6899abbf691b87a0d055fa9fe5a978b2fcde420b7653786d7d1a5ad1"
+  },
+  {
    "name": "BLSK_v1.7.107_FelizS_3.5.bfw",
    "family": "BLSK",
    "ext": ".bfw",
@@ -59,9 +72,9 @@
    "variant": "FelizS_3.5",
    "cfg": "6E7E31E9",
    "keyId": "638BA293",
-   "image": "0FC123826C0F3DB7",
+   "image": "66BD81EDB86EDA7B",
    "size": 112382,
-   "sha256": "11fc442682e1b7d2492bab6aefd1443aee9ec5583ee7d3b8d9ba87d8d8cbd121"
+   "sha256": "72b88bb33c20f2b4153b724d3b8f15f967bf8c34cbc4d9f46953daea908ec98d"
   },
   {
    "name": "BLSK_v1.7.107_FelizS_3.5.tsp",
@@ -83,9 +96,9 @@
    "variant": "Grand",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "8C28E55AB2A7CB03",
+   "image": "A5BE572B3B110A6B",
    "size": 112404,
-   "sha256": "6b52d46da9297700233094af16dacbe940a906f1b40c8a5f1656d34036d112ac"
+   "sha256": "6ff223abf8fc40b18ab1c34eef3abfa4556cac97e96d9a588bd359db4dbed924"
   },
   {
    "name": "BLSK_v1.7.107_Grand.tsp",
@@ -107,9 +120,9 @@
    "variant": "Klara_3.5",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "F1E0660F065BAD2C",
+   "image": "86A62DD4972EF972",
    "size": 112391,
-   "sha256": "8a09e25c87c7c0e851a988fd2b962da6fc3f90eff06b8a45eb22dea04e8f7780"
+   "sha256": "c6816d8fc15070e71edb14a999ebb97122c90d4761f6e5e484dca0aa368ed117"
   },
   {
    "name": "BLSK_v1.7.107_LFP.bfw",
@@ -120,9 +133,9 @@
    "variant": "LFP",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "81760418B92707AA",
+   "image": "009D094B6588A088",
    "size": 112379,
-   "sha256": "35426bef06de87c387af3ddbfa10fc835a3daa230b788a4554f1127975af6f50"
+   "sha256": "b9ad93379c775372e217570d62219786089ad11d9c7a68c958219bc12f52f24c"
   },
   {
    "name": "BLSK_v1.7.107_LFP.tsp",
@@ -144,9 +157,9 @@
    "variant": "Max",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "86A5D9243523CE38",
+   "image": "F925EB1A0F04D7BA",
    "size": 112402,
-   "sha256": "253f1640ea17905c53f3a09800fbed1faacd441fc9daa909a092de45b8e871a6"
+   "sha256": "b6c3d5fbaa1cdab313935fd24a97511295a963b4a0772a762485fc32db140556"
   },
   {
    "name": "BLSK_v1.7.107_Max.tsp",
@@ -168,9 +181,9 @@
    "variant": "MaxLite",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "414492D3879C18CA",
+   "image": "F5D43B971B76A16E",
    "size": 112406,
-   "sha256": "f442778c989b988951b0a94b579739bd3c32d3d675ddd8bd4a205709fc928ac2"
+   "sha256": "dcf919fcc3ad4980e5255eecfe8fd0ae6b240f20dbf5559e3a81a125cd8b74e8"
   },
   {
    "name": "BLSK_v1.7.107_MaxLite.tsp",
@@ -192,9 +205,9 @@
    "variant": "VentoNeo_3.5",
    "cfg": "5F6A31D9",
    "keyId": "638BA293",
-   "image": "7DD02208BFEDC62E",
+   "image": "C89798F61A6C09DF",
    "size": 112421,
-   "sha256": "f7b27ced7d266d429c6d10f00ba8126b0fe89cd2a9959d127de5bfcd89bfb84f"
+   "sha256": "1fc719ff90eaaf7dbfe814b7fcb979b31282de2aedff762d3f8b63d612ce6fe0"
   },
   {
    "name": "BLSK_v1.7.107_VeroX.bfw",
@@ -205,9 +218,9 @@
    "variant": "VeroX",
    "cfg": "6E7E31E9",
    "keyId": "638BA293",
-   "image": "6B18AFAB8696EA67",
-   "size": 112377,
-   "sha256": "1ba4efc5ad34df9349758395670fd63caf524c69fe8afc89da8bc304132ae65d"
+   "image": "542945B44269DCA9",
+   "size": 112386,
+   "sha256": "a9bf20f489000c4aab2d782d2715d96b6e6d462cb667ff688beac4e7edc67d1f"
   },
   {
    "name": "BLSK_v1.7.107_VeroX.tsp",
@@ -579,6 +592,19 @@
    "image": "4C1B6DA3431C0749",
    "size": 101775,
    "sha256": "97e7da285fa85a340f15d667fe800dbc5210cb867b7d42cb7bed08bfb576a1a9"
+  },
+  {
+   "name": "BSTM_v1.8.90_FelizNeo.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67674,
+   "version": "1.8.90",
+   "variant": "FelizNeo",
+   "cfg": "00000003",
+   "keyId": "638BA293",
+   "image": "CE1A4D67A624AEC6",
+   "size": 101733,
+   "sha256": "4424c58693851f43a35b394c8770f3f25626441a88d0970c02ab81777a019c34"
   },
   {
    "name": "BSTM_v1.8.90_FelizS_3.5.bfw",
