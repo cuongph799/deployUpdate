@@ -1,7 +1,106 @@
 {
  "format": 1,
- "updated": "2026-12-11T22:33:01+07:00",
+ "updated": "2026-12-12T16:43:58+07:00",
  "packages": [
+  {
+   "name": "BLSK_v1.7.121_EvoLiteNeo.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "BCCE81AFF7A113BB",
+   "version": "1.7.121",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "13a88fa8ddc64711558c08ae9124df298e1efe1ae8e42b5a4c816cf1c4ca820e"
+  },
+  {
+   "name": "BLSK_v1.7.121_Feliz2021.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "F487ACD271C9913A",
+   "version": "1.7.121",
+   "cfg": "6D5A039F",
+   "size": 53860,
+   "sha256": "63cf1368db04851b155db4d2fe69d9cb43c981a62652a8a5b6136f3022dec9b7"
+  },
+  {
+   "name": "BLSK_v1.7.121_Feliz2025_2.4.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "964C3EC88FB662D5",
+   "version": "1.7.121",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "71472488fef0966f2be023f2410a8faca384008e9ad3c855355b668f1af33a09"
+  },
+  {
+   "name": "BLSK_v1.7.121_FelizS_3.5.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "5A5BC3556B1D2D65",
+   "version": "1.7.121",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "8750d67d85b49dacba811f6c2edfd7ed155baa08c587b548e5d3d778ca2be3a6"
+  },
+  {
+   "name": "BLSK_v1.7.121_Grand.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "C2AE4D7523B488E9",
+   "version": "1.7.121",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "b471f5874651e5b568a48717af78be0c3099d05d35c502081289ff24297e4f20"
+  },
+  {
+   "name": "BLSK_v1.7.121_LFP.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "9C5677EFAF9ECB6C",
+   "version": "1.7.121",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "a2fc7ed4927ec76e1328d370e259e181e5627a08cf435dedbddcfff859356371"
+  },
+  {
+   "name": "BLSK_v1.7.121_Max.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "5E56FC99A027BB2B",
+   "version": "1.7.121",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "1907419c5795846157ab3a98e0df9204a2e1c79c067b382c8506d2367597d5e0"
+  },
+  {
+   "name": "BLSK_v1.7.121_MaxLite.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "4374DF00A84D669E",
+   "version": "1.7.121",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "35dafaee8945268df808f129ef272e8eb0bc16fc0c7259283421721941255459"
+  },
+  {
+   "name": "BLSK_v1.7.121_VeroX.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67449,
+   "image": "839EB29A1E482D9F",
+   "version": "1.7.121",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "f1de43f0afd1f4d2b5b8eb5005ab2137145b0e77d10f2fde152d7e201a81c272"
+  },
   {
    "name": "BLSK_v1.7.120_EvoLiteNeo.tsp",
    "family": "BLSK",
@@ -539,6 +638,66 @@
    "stock": true,
    "size": 26032,
    "sha256": "02ff0aaa9027c02da97760170f0d28cb088e4858651e28ebde9e154d71e3a6eb"
+  },
+  {
+   "name": "BSTM_v1.8.96_EvoGrand.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67680,
+   "image": "D2142E8C39D231C9",
+   "version": "1.8.96",
+   "variant": 1,
+   "variantName": "Evo Grand",
+   "size": 47588,
+   "sha256": "07b578b5081f0b047b97edddf71fac1daa8fd5a5ec4160c1d0a555224319986b"
+  },
+  {
+   "name": "BSTM_v1.8.96_EvoLFP.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67680,
+   "image": "1890DCF5B19573F8",
+   "version": "1.8.96",
+   "variant": 3,
+   "variantName": "Evo LFP",
+   "size": 47588,
+   "sha256": "9f62cf9b3a593130cc0fe61b77136d97a17ec71992bd18559880c2ea5db44198"
+  },
+  {
+   "name": "BSTM_v1.8.96_EvoMax.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67680,
+   "image": "08FDAFA9EF52C899",
+   "version": "1.8.96",
+   "variant": 2,
+   "variantName": "Evo Max",
+   "size": 47588,
+   "sha256": "203676959f8b983e1e78e9dc3d870f4aaedfb602178926e5ce9cc959ceedd46d"
+  },
+  {
+   "name": "BSTM_v1.8.96_EvoMaxLite.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67680,
+   "image": "83BAA1A62DFBE602",
+   "version": "1.8.96",
+   "variant": 4,
+   "variantName": "Evo Max Lite",
+   "size": 47588,
+   "sha256": "67342aa9574ac5620db89ddcadda7fe4a0f1e57560981a49f57d9b6739b2b057"
+  },
+  {
+   "name": "BSTM_v1.8.96_Feliz2021.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67680,
+   "image": "0E2FC5F4AF7F6C9A",
+   "version": "1.8.96",
+   "variant": 0,
+   "variantName": "Feliz 2021",
+   "size": 47588,
+   "sha256": "7dfd6048eb36c87ff8ad44dec3df57c51b0ef9486b106480b976619f34ff3a9a"
   },
   {
    "name": "BSTM_v1.8.94_EvoGrand.bfw",
