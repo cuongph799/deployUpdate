@@ -1,19 +1,19 @@
 {
  "format": 1,
- "updated": "2026-12-19T15:20:55+07:00",
+ "updated": "2026-12-19T15:48:03+07:00",
  "packages": [
   {
-   "name": "BLSK_v1.7.126_FelizS_1.5.bfw",
+   "name": "BLSK_v1.7.127_FelizS_1.5.bfw",
    "family": "BLSK",
    "ext": ".bfw",
-   "ver": 67454,
-   "version": "1.7.126",
+   "ver": 67455,
+   "version": "1.7.127",
    "variant": "FelizS_1.5",
    "cfg": "6E7E31E9",
    "keyId": "638BA293",
-   "image": "A270AA2638A45E08",
+   "image": "CCDAF2663BC02C63",
    "size": 112415,
-   "sha256": "40bb5c7c92be410387fa5e2a51bb1ea90bda3995c8a95f2fee4da21a628a133c"
+   "sha256": "36482c853ac30969317e27d8db443c2f372776b008eb6db9315f2461a80934fa"
   },
   {
    "name": "BLSK_v1.7.123_EvoLiteNeo.bfw",
@@ -791,17 +791,17 @@
    "sha256": "02ff0aaa9027c02da97760170f0d28cb088e4858651e28ebde9e154d71e3a6eb"
   },
   {
-   "name": "BSTM_v1.8.101_FelizS_1.5.bfw",
+   "name": "BSTM_v1.8.102_FelizS_1.5.bfw",
    "family": "BSTM",
    "ext": ".bfw",
-   "ver": 67685,
-   "version": "1.8.101",
+   "ver": 67686,
+   "version": "1.8.102",
    "variant": "FelizS_1.5",
    "cfg": "00000005",
    "keyId": "638BA293",
-   "image": "9E23CBE2F02C2796",
+   "image": "9530538B7F8677EC",
    "size": 102276,
-   "sha256": "676395f683f8dc8805ca2a9794be68e677bf60d02b3d9d50c3798678b236f1d8"
+   "sha256": "88f365a8e69fd815a9fae227be39305637dc33319f080700b19cb77133e24612"
   },
   {
    "name": "BSTM_v1.8.98_EvoGrand.bfw",
