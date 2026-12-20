@@ -3,6 +3,13 @@
  "hw": "C3HB",
  "packages": [
   {
+   "name": "HMI_BOX_v5.3.11.hmp",
+   "ver": 328459,
+   "version": "5.3.11",
+   "size": 1741996,
+   "sha256": "51f753150322aaa7f8e05ea28d3fdde0e9076feef6b5bf9aba18fed4cffc37b7"
+  },
+  {
    "name": "HMI_BOX_v5.3.10.hmp",
    "ver": 328458,
    "version": "5.3.10",
