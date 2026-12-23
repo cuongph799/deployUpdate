@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "hw": "EVT1",
+ "packages": [
+  {
+   "name": "EVT_v4.1.3.hmp",
+   "ver": 262403,
+   "version": "4.1.3",
+   "size": 1433372,
+   "sha256": "5ba6895e1a942032d2c8f21b4c2c673676edeeaaf4ab49d956f3a2d6d9c380b6"
+  }
+ ]
+}
