@@ -3,6 +3,13 @@
  "hw": "C3HM",
  "packages": [
   {
+   "name": "HMI_v5.3.16.hmp",
+   "ver": 328464,
+   "version": "5.3.16",
+   "size": 1729852,
+   "sha256": "45766bb81932ff4e54129705de03684f2c7e5ce53af84a793c063a8a47bedf7d"
+  },
+  {
    "name": "HMI_v5.3.13.hmp",
    "ver": 328461,
    "version": "5.3.13",
