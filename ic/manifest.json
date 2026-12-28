@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-24T20:45:38+07:00",
+ "updated": "2026-12-28T21:25:16+07:00",
  "packages": [
   {
    "name": "BLSK_v1.7.130_EvoLiteNeo.bfw",
@@ -665,6 +665,78 @@
    "stock": true,
    "size": 26032,
    "sha256": "02ff0aaa9027c02da97760170f0d28cb088e4858651e28ebde9e154d71e3a6eb"
+  },
+  {
+   "name": "BSTM_v1.8.104_EvoGrand.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "DD0DB4F26282826A",
+   "version": "1.8.104",
+   "variant": 1,
+   "variantName": "Evo Grand",
+   "size": 47588,
+   "sha256": "72b6229c9d09ecb5f956387a2369592a4399f37fb26b711c9a4a38f3acb0f075"
+  },
+  {
+   "name": "BSTM_v1.8.104_EvoLFP.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "2D858DFDED5E894B",
+   "version": "1.8.104",
+   "variant": 3,
+   "variantName": "Evo LFP",
+   "size": 47588,
+   "sha256": "0647455d1c761829431e13327933bfabfbc4b4c265a33297a1f178ff1a90e7c2"
+  },
+  {
+   "name": "BSTM_v1.8.104_EvoLFP15.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "6DE5688DC6D326AC",
+   "version": "1.8.104",
+   "variant": 5,
+   "variantName": "Evo LFP · pin Evo Max",
+   "size": 47588,
+   "sha256": "b091aa34a814d1c43e4fff0ed45b1879310f02d59f591e0ecd90fa08d9d53017"
+  },
+  {
+   "name": "BSTM_v1.8.104_EvoMax.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "FE8BD74111424414",
+   "version": "1.8.104",
+   "variant": 2,
+   "variantName": "Evo Max",
+   "size": 47588,
+   "sha256": "c7e549ed8d7f0709d6582941d511be7decd54cb45e75f1e155f2578a85f1dd49"
+  },
+  {
+   "name": "BSTM_v1.8.104_EvoMaxLite.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "F8D8CD97DBAA3E9C",
+   "version": "1.8.104",
+   "variant": 4,
+   "variantName": "Evo Max Lite",
+   "size": 47588,
+   "sha256": "d037642c7a405f639e08943122c41fc68bcc41fba8796f98bf36aacd141f9aca"
+  },
+  {
+   "name": "BSTM_v1.8.104_Feliz2021.fzp",
+   "family": "BSTM",
+   "ext": ".fzp",
+   "ver": 67688,
+   "image": "00C3592E67961D93",
+   "version": "1.8.104",
+   "variant": 0,
+   "variantName": "Feliz 2021",
+   "size": 47588,
+   "sha256": "b5b468c546e1674bb180a6d2c9135d1408348e90c269dc7e3bdc4208ab66ae38"
   },
   {
    "name": "BSTM_v1.8.102_EvoGrand.bfw",
