@@ -1,7 +1,117 @@
 {
  "format": 1,
- "updated": "2026-12-28T23:15:00+07:00",
+ "updated": "2026-12-28T23:28:04+07:00",
  "packages": [
+  {
+   "name": "BLSK_v1.7.132_EvoLiteNeo.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "F3E145E252FBD185",
+   "version": "1.7.132",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "9de913036ae78c3a61e9f46b12b2a7ff590a4b651b6b2a94612d1bc82c499533"
+  },
+  {
+   "name": "BLSK_v1.7.132_Feliz2021.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "76AA617C03777AC6",
+   "version": "1.7.132",
+   "cfg": "6D5A039F",
+   "size": 53860,
+   "sha256": "e67af88ec1534c8085863c5d4988a6bd33db3ee6738c64c07cef43d921c8040d"
+  },
+  {
+   "name": "BLSK_v1.7.132_Feliz2025_2.4.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "D1B49F58A699FF80",
+   "version": "1.7.132",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "dcd741a07dce1d28827e3ff64f7214678ce62bd69e93a5ed2a7a918f83a197d1"
+  },
+  {
+   "name": "BLSK_v1.7.132_FelizS_1.5.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "98847ED80E8D3953",
+   "version": "1.7.132",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "760685aee54de0217fd9e795e4a52befe3d5b7b2969fe00e4e65ae6f9c2480e7"
+  },
+  {
+   "name": "BLSK_v1.7.132_FelizS_3.5.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "7F1CCD4CD110DA35",
+   "version": "1.7.132",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "94182a0f55de61d4ec7bf17e29f91c1f8bcfb4f1dce46ec5e795c9386b16c49a"
+  },
+  {
+   "name": "BLSK_v1.7.132_Grand.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "EB77EDE0E4F271A5",
+   "version": "1.7.132",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "dc06dfb21d388ae1e920d4b4b1b1de8b255a3e6ba9c49dc0c6dc57a97a63fff8"
+  },
+  {
+   "name": "BLSK_v1.7.132_LFP.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "7CC9DB00BE937F6A",
+   "version": "1.7.132",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "4271ad3f417a2e2567a4b07ec15f19d7339ed0e4c181ba97f75e059373eb55c7"
+  },
+  {
+   "name": "BLSK_v1.7.132_Max.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "E9487C861F1F9519",
+   "version": "1.7.132",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "10117a48f3dda79a96c11694d5b251dd1d5c755fe6170c0aa22c8eda43dec6c8"
+  },
+  {
+   "name": "BLSK_v1.7.132_MaxLite.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "BD31A202FC3A0EE9",
+   "version": "1.7.132",
+   "cfg": "5F6A31D9",
+   "size": 53860,
+   "sha256": "80bd35e0c4834606d6c1ef04f32720f97bc66fa482102de8528271a736876684"
+  },
+  {
+   "name": "BLSK_v1.7.132_VeroX.tsp",
+   "family": "BLSK",
+   "ext": ".tsp",
+   "ver": 67460,
+   "image": "C399CF16A666DA24",
+   "version": "1.7.132",
+   "cfg": "6E7E31E9",
+   "size": 53860,
+   "sha256": "b354984d1c1d06a729c266c4dc916fc2d1de7baee7c0048688f52e9fef5ab09a"
+  },
   {
    "name": "BLSK_v1.7.130_EvoLiteNeo.bfw",
    "family": "BLSK",
