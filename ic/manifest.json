@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-28T23:14:59+07:00",
+ "updated": "2026-12-28T23:15:00+07:00",
  "packages": [
   {
    "name": "BLSK_v1.7.130_EvoLiteNeo.bfw",
@@ -667,6 +667,19 @@
    "sha256": "02ff0aaa9027c02da97760170f0d28cb088e4858651e28ebde9e154d71e3a6eb"
   },
   {
+   "name": "BSTM_v1.8.108_EvoGrand.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "EvoGrand",
+   "cfg": "00000001",
+   "keyId": "638BA293",
+   "image": "D6B40B54E4560876",
+   "size": 101705,
+   "sha256": "1a82ab5679213ad8e7c8d5476bbdc2dc82c666567b448b7c6112cc66b43e248f"
+  },
+  {
    "name": "BSTM_v1.8.108_EvoGrand.fzp",
    "family": "BSTM",
    "ext": ".fzp",
@@ -677,6 +690,19 @@
    "variantName": "Evo Grand",
    "size": 47588,
    "sha256": "d6a55159d150880203bc5b2ad322d9e2b9eb235509e2af238474a39dc1a3e407"
+  },
+  {
+   "name": "BSTM_v1.8.108_EvoLFP.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "EvoLFP",
+   "cfg": "00000003",
+   "keyId": "638BA293",
+   "image": "D132C29AA02A09D5",
+   "size": 101703,
+   "sha256": "27b93483df6dc0f35fb5215928627ac3f9add25696df9119db43ba7e20f6b7ef"
   },
   {
    "name": "BSTM_v1.8.108_EvoLFP.fzp",
@@ -691,6 +717,19 @@
    "sha256": "e6ec3e918efe50fbc335c8f3beab13cbcb1997f8845df3947467820f7af47fce"
   },
   {
+   "name": "BSTM_v1.8.108_EvoLFP15.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "EvoLFP15",
+   "cfg": "00000005",
+   "keyId": "638BA293",
+   "image": "F175BDDE69B2B863",
+   "size": 101705,
+   "sha256": "d81d901ceb2e2c742a0e1038eedf94167450510d7b9e5368ef7531668a03a13e"
+  },
+  {
    "name": "BSTM_v1.8.108_EvoLFP15.fzp",
    "family": "BSTM",
    "ext": ".fzp",
@@ -701,6 +740,19 @@
    "variantName": "Evo LFP · pin Evo Max",
    "size": 47588,
    "sha256": "be1c462ad7d51d373c35d304cc14d5e96e502f3ea3e77cb9333fb40e45817541"
+  },
+  {
+   "name": "BSTM_v1.8.108_EvoMax.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "EvoMax",
+   "cfg": "00000002",
+   "keyId": "638BA293",
+   "image": "3C174CE898C2163D",
+   "size": 102241,
+   "sha256": "4f2818085dedf076df3a7d69d1def862c97c60e24f2772274016324ed075dedf"
   },
   {
    "name": "BSTM_v1.8.108_EvoMax.fzp",
@@ -715,6 +767,19 @@
    "sha256": "bb9a91f65128a970c219a2029b55bd246ff56be269cb04a2f0ea45da02818782"
   },
   {
+   "name": "BSTM_v1.8.108_EvoMaxLite.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "EvoMaxLite",
+   "cfg": "00000004",
+   "keyId": "638BA293",
+   "image": "E38D955EF3AEB45A",
+   "size": 102245,
+   "sha256": "74ac9e687cd3a6cd8dc839f2daffdcb691b60955789bb1a564dd2fac9b2113d0"
+  },
+  {
    "name": "BSTM_v1.8.108_EvoMaxLite.fzp",
    "family": "BSTM",
    "ext": ".fzp",
@@ -727,6 +792,19 @@
    "sha256": "9e6b39fcf25c7b20f54c01319c1dd72945bb36ea28e45ca32aa0163e487f2ab8"
   },
   {
+   "name": "BSTM_v1.8.108_Feliz2021.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "Feliz2021",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "83E81B6BA7158457",
+   "size": 102244,
+   "sha256": "986cf3471eacc60aadf468438f12249d29fa21d16b58a7cca59c9bd4cd3dc1f9"
+  },
+  {
    "name": "BSTM_v1.8.108_Feliz2021.fzp",
    "family": "BSTM",
    "ext": ".fzp",
@@ -737,6 +815,110 @@
    "variantName": "Feliz 2021",
    "size": 47588,
    "sha256": "2fc73e79ee02b739407bf6b1d2e7e2f49d839bcfcf482f5448ab548c26ed6c9a"
+  },
+  {
+   "name": "BSTM_v1.8.108_Feliz2025_2.4.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "Feliz2025_2.4",
+   "cfg": "00000001",
+   "keyId": "638BA293",
+   "image": "0B4A66F645B66A9A",
+   "size": 101776,
+   "sha256": "60648376d7360f384646be8f190d73d112747413d2277d3d3a9803db981f27c1"
+  },
+  {
+   "name": "BSTM_v1.8.108_FelizNeo.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "FelizNeo",
+   "cfg": "00000003",
+   "keyId": "638BA293",
+   "image": "D53D8EC9D027AF6B",
+   "size": 101734,
+   "sha256": "7aa695ad48422d3bba876e7e35a35166c4473bd7bd875810839986a755bff73b"
+  },
+  {
+   "name": "BSTM_v1.8.108_FelizS_1.5.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "FelizS_1.5",
+   "cfg": "00000005",
+   "keyId": "638BA293",
+   "image": "9BFE92379F44080A",
+   "size": 101738,
+   "sha256": "dce8699d6d32bca3e586f82c3ae808dd85df999ee4194de2b50996ec91131ca1"
+  },
+  {
+   "name": "BSTM_v1.8.108_FelizS_3.5.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "FelizS_3.5",
+   "cfg": "00000003",
+   "keyId": "638BA293",
+   "image": "18D621B241226E17",
+   "size": 101736,
+   "sha256": "37a368eccb681367b534e5bc71290416272b336fa4ce8c7118995f3fec91fc12"
+  },
+  {
+   "name": "BSTM_v1.8.108_KlaraA2_5Binh.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "KlaraA2_5Binh",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "708694CD46D6E46B",
+   "size": 102339,
+   "sha256": "e9c808ff51fec6036502f815bdd19945e48dfb6d1f4e0b3596e5e21c88ff6964"
+  },
+  {
+   "name": "BSTM_v1.8.108_KlaraA2_6Binh.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "KlaraA2_6Binh",
+   "cfg": "00000000",
+   "keyId": "638BA293",
+   "image": "8B35FEF5645CBEDB",
+   "size": 102326,
+   "sha256": "e8d825658d9e651100d787f96365fe3ebdbad00a7ef18ba3e16493b9e75f393f"
+  },
+  {
+   "name": "BSTM_v1.8.108_KlaraS_3.5.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "KlaraS_3.5",
+   "cfg": "00000003",
+   "keyId": "638BA293",
+   "image": "6DE44BB3FCB67BA0",
+   "size": 101808,
+   "sha256": "8c99d2ad728927dfd1263afd6a72d0cfed3e8a6fba8dfa95bf37695911c10ec8"
+  },
+  {
+   "name": "BSTM_v1.8.108_VeroX.bfw",
+   "family": "BSTM",
+   "ext": ".bfw",
+   "ver": 67692,
+   "version": "1.8.108",
+   "variant": "VeroX",
+   "cfg": "00000001",
+   "keyId": "638BA293",
+   "image": "B3094B4A7732A5FE",
+   "size": 101779,
+   "sha256": "853108932d8b033c56a27d4086e22aab04d173f6d5ae14b543b6fe5efcc84914"
   },
   {
    "name": "BSTM_v1.8.106_EvoGrand.bfw",
